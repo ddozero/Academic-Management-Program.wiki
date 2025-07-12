@@ -1,4 +1,4 @@
-<img width="1269" height="178" alt="image" src="https://github.com/user-attachments/assets/3bec9356-c6d1-4c9a-8276-a2d5322090c3" />
+<img width="756" height="170" alt="image" src="https://github.com/user-attachments/assets/7ed903c2-73fc-49e0-9484-0d68447d42e3" />
 
 ## SYS Academy는 어떤 서비스를 제공하나요?
 
