@@ -1,6 +1,6 @@
 <img width="756" height="170" alt="image" src="https://github.com/user-attachments/assets/7ed903c2-73fc-49e0-9484-0d68447d42e3" />
 
-## SYS Academy는 어떤 서비스를 제공하나요?
+## 🏫 SYS Academy는 어떤 서비스를 제공하나요?
 
 * 학원 내부 이용자들에게 학원 관리 서비스를 제공하는 프로그램입니다.
 * 학원 관리자는 매니저(직원)과 반 관리
